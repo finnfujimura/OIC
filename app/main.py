@@ -70,8 +70,24 @@ from app.audio import devices, record_audio, record_until_release, play_wav
 from app.stt import transcribe
 from app.llm import generate
 from app.tts import synthesize
+from app.rag import retrieve
 from app.util import cleanup_temp, cleanup_file
 from app.util.log import info, error, set_level
+
+
+# Keywords that trigger RAG retrieval
+RAG_TRIGGER_KEYWORDS = {
+    "how", "fix", "repair", "start", "build", "make", "create",
+    "survive", "emergency", "first aid", "wound", "fire", "water",
+    "shelter", "help", "treat", "stop", "bleeding", "hypothermia",
+    "purify", "filter", "safe", "danger"
+}
+
+
+def should_use_rag(query: str) -> bool:
+    """Determine if query should trigger RAG retrieval."""
+    query_lower = query.lower()
+    return any(keyword in query_lower for keyword in RAG_TRIGGER_KEYWORDS)
 
 
 def run_voice_loop():
@@ -123,7 +139,17 @@ def run_voice_loop():
             # LLM: Generate response
             print(">> Thinking...")
             context = state.get_context_prompt()
-            full_prompt = context + transcript
+            
+            # RAG: Retrieve relevant knowledge if this is a technical question
+            rag_context = ""
+            if should_use_rag(transcript):
+                info("RAG triggered", query=transcript[:50])
+                chunks = retrieve(transcript)
+                if chunks:
+                    rag_context = "Reference Information:\n" + "\n---\n".join(chunks) + "\n\n"
+                    info("RAG retrieved", chunks=len(chunks))
+            
+            full_prompt = rag_context + context + transcript
 
             llm_result = generate(
                 prompt=full_prompt,

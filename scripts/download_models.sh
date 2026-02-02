@@ -36,18 +36,13 @@ else
 fi
 
 # LLM model (user needs to provide or download separately)
-echo ""
-echo ">> LLM Model"
-LLM_MODEL="$MODELS_DIR/model.gguf"
+echo ">> LLM Model (Llama 3.2 3B)"
+LLM_MODEL="$MODELS_DIR/Llama-3.2-3B-Instruct-Q4_K_M.gguf"
 if [ ! -f "$LLM_MODEL" ]; then
-    echo "   No LLM model found at: $LLM_MODEL"
-    echo "   Please download a GGUF model (2B-3B Q4_K_M recommended) and place it at:"
-    echo "   $LLM_MODEL"
-    echo ""
-    echo "   Suggested models:"
-    echo "   - Phi-3-mini-4k-instruct (3.8B): https://huggingface.co/microsoft/Phi-3-mini-4k-instruct-gguf"
-    echo "   - Gemma-2B: https://huggingface.co/google/gemma-2b-it-GGUF"
-    echo "   - TinyLlama-1.1B: https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF"
+    echo "   Downloading Llama 3.2 3B..."
+    curl -L -o "$LLM_MODEL" \
+        "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/main/Llama-3.2-3B-Instruct-Q4_K_M.gguf"
+    echo "   Downloaded: $LLM_MODEL"
 else
     echo "   Found: $LLM_MODEL"
 fi

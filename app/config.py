@@ -16,7 +16,7 @@ PIPER_PATH = os.environ.get("PIPER_PATH", str(BIN_DIR / "piper" / "piper" / "pip
 
 # Model paths
 WHISPER_MODEL = os.environ.get("WHISPER_MODEL", str(MODELS_DIR / "ggml-base.en.bin"))
-LLM_MODEL = os.environ.get("LLM_MODEL", str(MODELS_DIR / "model.gguf"))
+LLM_MODEL = os.environ.get("LLM_MODEL", str(MODELS_DIR / "Llama-3.2-3B-Instruct-Q4_K_M.gguf"))
 PIPER_MODEL = os.environ.get("PIPER_MODEL", str(MODELS_DIR / "en_US-lessac-medium.onnx"))
 PIPER_CONFIG = os.environ.get("PIPER_CONFIG", str(MODELS_DIR / "en_US-lessac-medium.onnx.json"))
 
@@ -46,3 +46,9 @@ PTT_KEY = "space"
 
 # Logging
 LOG_LEVEL = os.environ.get("LOG_LEVEL", "INFO")
+
+# RAG settings
+KNOWLEDGE_SOURCE_DIR = PROJECT_ROOT / "knowledge_source"
+KNOWLEDGE_INDEX_PATH = MODELS_DIR / "knowledge" / "bm25_index.json"
+RAG_TOP_K = 3  # Number of chunks to retrieve
+

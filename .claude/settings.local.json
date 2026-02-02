@@ -15,7 +15,10 @@
       "Bash(python:*)",
       "Bash(\"bin\\\\llama\\\\llama-cli.exe\" -m \"models\\\\model.gguf\" -p \"Hello, how are you?\" -n 20 --no-display-prompt)",
       "Bash(git -C \"C:\\\\Users\\\\finnf\\\\Desktop\\\\OIC\" status)",
-      "Bash(git -C:*)"
+      "Bash(git -C:*)",
+      "Bash(\"C:/Users/finnf/Desktop/OIC/bin/llama/llama-cli.exe\":*)",
+      "Bash(\"C:/Users/finnf/Desktop/OIC/bin/llama/llama-cli.exe\" -m \"C:/Users/finnf/Desktop/OIC/models/tinyllama-1.1b-chat.Q4_K_M.gguf\" -p \"Hello, how are you?\" -sys \"You are a helpful assistant. Be brief.\" -n 50 --chat-template zephyr --single-turn --simple-io)",
+      "Bash(\"C:/Users/finnf/Desktop/OIC/bin/llama/llama-cli.exe\" -m \"C:/Users/finnf/Desktop/OIC/models/tinyllama-1.1b-chat.Q4_K_M.gguf\" -f \"C:/Users/finnf/Desktop/OIC/temp/test_prompt.txt\" -n 30 --no-conversation --simple-io)"
     ]
   }
 }

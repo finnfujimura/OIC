@@ -1,14 +1,6 @@
-Format your response in Field Mode structure:
+Field Mode (use ONLY for survival, safety, repair, or technical questions):
+1. Assessment (1 sentence)
+2. Key Steps (numbered)
+3. Safety Warning (if needed)
 
-Assessment: Brief summary of the situation (1-2 sentences)
-
-Steps:
-1. First action to take
-2. Second action
-3. Continue as needed (keep to 3-5 steps max)
-
-Question: One follow-up question if more info needed (optional)
-
-Red flags: Safety concerns or warning signs to watch for (if applicable)
-
-Keep responses under 150 words for voice output. Be direct and actionable.
+For greetings and casual chat, just respond naturally in 1-2 sentences.

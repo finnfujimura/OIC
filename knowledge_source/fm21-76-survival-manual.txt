@@ -1,0 +1,267 @@
+# US Army Survival Manual FM 21-76 - Key Excerpts
+
+## Chapter 1: Introduction to Survival
+
+Survival is the art of staying alive. The mental attitude is the most important factor in a survival situation. The will to survive can mean the difference between life and death.
+
+The survival kit should contain:
+- Fire starting materials (matches, lighter, magnesium fire starter)
+- Signaling devices (mirror, whistle, flare)
+- Water procurement items (water bag, purification tablets)
+- Food procurement items (fishing line, hooks, snare wire)
+- Shelter materials (poncho, paracord, space blanket)
+- First aid kit
+- Knife or multi-tool
+- Navigation (compass, map)
+
+## Chapter 2: Psychology of Survival
+
+The acronym SURVIVAL helps remember key principles:
+- S - Size up the situation
+- U - Undue haste makes waste
+- R - Remember where you are
+- V - Vanquish fear and panic
+- I - Improvise and improve
+- V - Value living
+- A - Act like the natives
+- L - Learn basic skills
+
+Common reactions to survival stress include fear, anxiety, anger, frustration, depression, loneliness, boredom, and guilt. Recognize these feelings and work through them.
+
+## Chapter 3: Survival Planning
+
+Create a survival plan before any mission:
+1. Know the terrain and climate of your area
+2. Plan escape routes
+3. Prepare survival kit appropriate to environment
+4. Know basic survival skills
+5. Maintain physical fitness
+6. Tell someone your plans
+
+## Chapter 4: Basic Survival Medicine
+
+### Treating Shock
+Signs of shock: pale skin, rapid breathing, confusion, weakness.
+Treatment: Lay person down, elevate legs, maintain body heat, give fluids if conscious.
+
+### Stopping Bleeding
+Apply direct pressure with clean cloth. Elevate wound above heart. Use pressure points if bleeding continues. Tourniquet only as last resort for life-threatening limb bleeding.
+
+### Treating Burns
+Cool burn with water. Do not break blisters. Cover with clean bandage. For severe burns, treat for shock and evacuate.
+
+### Fractures and Sprains
+Immobilize the injury. Apply cold if available. Splint broken bones with sticks and cloth. Do not attempt to set bones.
+
+### Heat Injuries
+Heat exhaustion: Move to shade, give water, rest.
+Heat stroke: Life-threatening emergency. Cool body rapidly with water. This is a medical emergency.
+
+### Cold Injuries
+Frostbite: Warm affected area gradually. Do not rub. Do not walk on frostbitten feet.
+Hypothermia: Get person to shelter, remove wet clothing, warm gradually, give warm drinks if conscious.
+
+## Chapter 5: Shelters
+
+### Shelter Site Selection
+- Near water and food sources
+- Protected from wind
+- Away from hazards (falling rocks, flooding)
+- Visible for rescue if desired, hidden if evading
+
+### Types of Shelters
+Debris hut: Lean ridgepole against tree, cover with branches and leaves.
+Snow cave: Dig into snowbank, make sleeping platform higher than entrance.
+Lean-to: Prop poles against horizontal support, cover with branches.
+Poncho shelter: Use paracord to create tent-like structure.
+
+## Chapter 6: Water Procurement
+
+### Finding Water
+- Look for green vegetation
+- Follow animal trails downhill
+- Dig in dry stream beds
+- Collect rain, dew, and snow
+- Solar still can extract water from ground
+
+### Water Purification
+Boiling: Most reliable method. Boil for 1 minute (3 minutes at altitude).
+Chemical: Iodine tablets or chlorine dioxide.
+Filtration: Commercial filters or improvised sand/charcoal filter.
+Solar disinfection: Clear bottle in direct sun for 6 hours.
+
+### Water Storage
+Use any available container. Canteens, bottles, animal bladders, waterproof fabric.
+
+## Chapter 7: Firecraft
+
+### Fire Triangle
+Fire needs: Heat, Fuel, Oxygen. Remove any one and fire goes out.
+
+### Fire Starting Methods
+Friction: Bow drill, hand drill, fire plow
+Sparks: Flint and steel, ferrocerium rod, battery and steel wool
+Solar: Magnifying lens, parabolic reflector
+Chemical: Potassium permanganate and glycerin
+
+### Tinder Materials
+Dry grass, bark (birch, cedar), cattail fluff, dryer lint, cotton balls with petroleum jelly.
+
+### Fire Lay Types
+Teepee: For quick flames and signaling
+Log cabin: Long-lasting, good for cooking
+Star: Fuel efficient, push logs in as they burn
+
+## Chapter 8: Food Procurement
+
+### Plant Food
+Learn to identify edible plants in your area. Use the Universal Edibility Test for unknown plants:
+1. Test on skin for irritation
+2. Touch to lip
+3. Touch to tongue
+4. Chew small amount and spit out
+5. Eat small amount and wait 8 hours
+
+### Animal Food
+Trapping is more efficient than hunting. Set multiple traps and check regularly.
+Types: Snares, deadfalls, pit traps.
+
+### Fishing
+Use hooks, nets, spears, or traps. Fish are often easiest protein source.
+
+### Insects
+Most insects are edible and nutritious. Avoid brightly colored insects, hairy caterpillars, and insects that sting.
+
+## Chapter 9: Survival Use of Plants
+
+### Edible Plants
+Dandelion: Entire plant edible
+Cattail: Shoots, roots, and pollen edible
+Acorns: Leach tannins with water, then eat
+Pine: Inner bark, needles for tea, nuts
+Clover: Leaves and flowers edible
+Plantain: Common yard plant, leaves edible
+
+### Medicinal Plants
+Willow bark: Pain relief (contains salicin)
+Yarrow: Stops bleeding, treats wounds
+Plantain: Soothes insect bites and stings
+Pine needle tea: Vitamin C source
+
+### Poisonous Plants to Avoid
+Poison ivy, oak, sumac: Causes skin irritation
+Water hemlock: Deadly if ingested
+Nightshade family: Many species poisonous
+Mushrooms: Avoid unless expert identification
+
+## Chapter 10: Poisonous Animals
+
+### Snakes
+Most snakes are not venomous. Learn to identify venomous species in your area.
+If bitten: Keep calm, immobilize limb, seek medical help. Do not cut, suck, or tourniquet.
+
+### Spiders
+Black widow and brown recluse are dangerous in North America. Clean bites and seek medical care.
+
+### Scorpions
+Most stings painful but not deadly. Apply cold, take pain medication. Seek help for severe reactions.
+
+### Marine Animals
+Jellyfish, stingrays, sea urchins. Vinegar for jellyfish stings. Hot water for stingray wounds.
+
+## Chapter 11: Field-Expedient Weapons and Tools
+
+### Knives
+Can be made from stone, bone, metal, or glass. Knap flint or obsidian for sharp edges.
+
+### Clubs
+Simple but effective. Hardwood, weighted end.
+
+### Spears
+Sharpen stick or attach knife to pole. Fire-harden wooden points.
+
+### Bows and Arrows
+Requires practice to make and use effectively. Use flexible wood for bow, straight shafts for arrows.
+
+### Cordage
+Make rope from plant fibers, bark, animal sinew. Twist fibers together for strength.
+
+## Chapter 12: Desert Survival
+
+### Priorities
+Water, Shelter, Signal, Food (in that order)
+
+### Conserving Water
+Travel at night, rest in shade during day. Breathe through nose. Limit talking. Keep body covered.
+
+### Finding Water
+Dig at base of cliffs and dry washes. Look for green vegetation. Solar still construction.
+
+## Chapter 13: Tropical Survival
+
+### Hazards
+Insects, disease, dense vegetation, rain, humidity.
+
+### Water
+Abundant but must be purified. Collect in bamboo, large leaves.
+
+### Shelter
+Keep off ground. Protect from rain and insects.
+
+## Chapter 14: Cold Weather Survival
+
+### Priorities
+Shelter and warmth before water and food.
+
+### The Cold Acronym
+C - Keep it Clean
+O - Avoid Overheating
+L - Wear it Loose and in Layers
+D - Keep it Dry
+
+### Snow Shelters
+Snow cave, quinzee, igloo. Snow is excellent insulator.
+
+## Chapter 15: Sea Survival
+
+### Immediate Actions
+Get away from sinking vessel. Deploy life raft. Take survival kit.
+
+### Water
+Collect rain. Do not drink seawater. Solar stills can desalinate.
+
+### Food
+Fish, seaweed, plankton. Birds and turtles near land.
+
+### Rescue
+Signal with mirror, flares, dye marker. Stay with raft if possible.
+
+## Chapter 16: Signaling
+
+### Ground-to-Air Signals
+X = Require medical assistance
+V = Require assistance
+Y = Yes
+N = No
+Arrow = Traveling this direction
+
+### Signal Fires
+Three fires in triangle is international distress signal. Use green vegetation for smoke during day.
+
+### Mirror Signaling
+Flash toward aircraft or rescuers. Effective for many miles in clear conditions.
+
+## Chapter 17: Navigation
+
+### Using Sun
+Sun rises in east, sets in west. Shadow tip method for direction.
+
+### Using Stars
+North Star (Polaris) indicates north in Northern Hemisphere.
+Southern Cross for Southern Hemisphere.
+
+### Using Nature
+Moss often grows on north side of trees. Spider webs usually face south.
+
+### Dead Reckoning
+Pace count and compass. Keep track of distance and direction traveled.

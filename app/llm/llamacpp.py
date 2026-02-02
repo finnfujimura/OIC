@@ -22,6 +22,17 @@ class LLMResult:
     error: Optional[str] = None
 
 
+def _format_prompt_llama3(user_prompt: str, system_prompt: Optional[str] = None) -> str:
+    """Format prompt using Llama 3 chat template."""
+    # <|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\n{system_prompt}<|eot_id|><|start_header_id|>user<|end_header_id|>\n\n{user_prompt}<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n
+    parts = ["<|begin_of_text|>"]
+    if system_prompt:
+        parts.append(f"<|start_header_id|>system<|end_header_id|>\n\n{system_prompt}<|eot_id|>")
+    parts.append(f"<|start_header_id|>user<|end_header_id|>\n\n{user_prompt}<|eot_id|>")
+    parts.append("<|start_header_id|>assistant<|end_header_id|>\n\n")
+    return "".join(parts)
+
+
 def generate(prompt: str, system_prompt: Optional[str] = None) -> LLMResult:
     """
     Generate a response using llama.cpp.
@@ -43,29 +54,32 @@ def generate(prompt: str, system_prompt: Optional[str] = None) -> LLMResult:
             error=f"LLM model not found: {model_path}. Download with scripts/download_models.sh",
         )
 
+    # Format prompt with Llama 3 template
+    formatted_prompt = _format_prompt_llama3(prompt, system_prompt)
+
+    # Write prompt to temp file (avoids shell escaping issues with newlines)
+    import tempfile
+    prompt_file = Path(tempfile.mktemp(suffix=".txt", dir=config.TEMP_DIR))
+    prompt_file.write_text(formatted_prompt, encoding="utf-8")
+
     # Build command with proper options for non-interactive mode
     cmd = [
         config.LLAMA_CPP_PATH,
         "-m", str(model_path),
-        "-p", prompt,
+        "-f", str(prompt_file),  # Read prompt from file
         "-n", str(config.LLM_MAX_TOKENS),
         "-c", str(config.LLM_CONTEXT_SIZE),
         "-t", str(config.LLM_THREADS),
         "--temp", str(config.LLM_TEMPERATURE),
         "--single-turn",      # Exit after one response
         "--simple-io",        # Better subprocess compatibility
-        "--no-display-prompt",
     ]
-
-    # Add system prompt if provided
-    if system_prompt:
-        cmd.extend(["-sys", system_prompt])
 
     debug("Running llama.cpp", prompt_len=len(prompt))
 
     start_time = time.perf_counter()
 
-    try:
+    try:  # noqa: SIM105 - need finally for cleanup
         result = subprocess.run(
             cmd,
             capture_output=True,
@@ -86,23 +100,32 @@ def generate(prompt: str, system_prompt: Optional[str] = None) -> LLMResult:
             )
 
         raw_output = result.stdout.strip()
+        
+        response = raw_output # Default to full output if no match
 
-        # Parse out just the response from llama.cpp output
-        # Output format: banner + "> prompt\n\nresponse\n\n[ Prompt: X t/s | Generation: Y t/s ]"
-        response = raw_output
-
-        # Try to extract just the response using regex
-        # Pattern: everything between "> prompt" line and "[ Prompt:" timing line
-        response_match = re.search(
-            r"^> .+?\n\n(.+?)\n\n\[ Prompt:",
+        # Try to extract just the response using regex for Llama 3
+        # Pattern 1: Standard case - everything after the LAST assistant header
+        # <|start_header_id|>assistant<|end_header_id|>
+        match_standard = re.search(
+            r".*<\|start_header_id\|>assistant<\|end_header_id\|>(.+?)\[ Prompt:",
             raw_output,
             re.DOTALL | re.MULTILINE
         )
-        if response_match:
-            response = response_match.group(1).strip()
+        
+        # Pattern 2: Truncated case - llama.cpp cut off the prompt
+        match_truncated = re.search(
+            r".*\.\.\. \(truncated\)(.+?)\[ Prompt:",
+            raw_output,
+            re.DOTALL | re.MULTILINE
+        )
+        
+        if match_standard:
+            response = match_standard.group(1).strip()
+        elif match_truncated:
+            response = match_truncated.group(1).strip()
         else:
-            # Fallback: try to find content after "> " and before "Exiting"
-            alt_match = re.search(r"^> .+?\n\n(.+?)\n\nExiting", raw_output, re.DOTALL | re.MULTILINE)
+            # Fallback for when [ Prompt: stats are missing or different format
+            alt_match = re.search(r".*<\|start_header_id\|>assistant<\|end_header_id\|>(.+?)Exiting", raw_output, re.DOTALL | re.MULTILINE)
             if alt_match:
                 response = alt_match.group(1).strip()
 
@@ -154,3 +177,7 @@ def generate(prompt: str, system_prompt: Optional[str] = None) -> LLMResult:
             success=False,
             error=str(e),
         )
+    finally:
+        # Clean up temp prompt file
+        if prompt_file.exists():
+            prompt_file.unlink()
