@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile:*)",
+      "Bash(tree:*)",
+      "Bash(python app/main.py:*)",
+      "Bash(pip install:*)",
+      "Bash(curl:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(unzip:*)",
+      "Bash(\"C:\\\\Users\\\\finnf\\\\Desktop\\\\OIC\\\\bin\\\\whisper\\\\Release\\\\whisper-cli.exe\" --help)",
+      "Bash(\"C:\\\\Users\\\\finnf\\\\Desktop\\\\OIC\\\\bin\\\\llama\\\\llama-cli.exe\" --help)",
+      "Bash(\"C:\\\\Users\\\\finnf\\\\Desktop\\\\OIC\\\\bin\\\\piper\\\\piper\\\\piper.exe\" --help)",
+      "Bash(\"bin\\\\piper\\\\piper\\\\piper.exe\" --model \"models\\\\en_US-lessac-medium.onnx\" --output_file \"temp\\\\test_tts.wav\")",
+      "Bash(python:*)",
+      "Bash(\"bin\\\\llama\\\\llama-cli.exe\" -m \"models\\\\model.gguf\" -p \"Hello, how are you?\" -n 20 --no-display-prompt)",
+      "Bash(git -C \"C:\\\\Users\\\\finnf\\\\Desktop\\\\OIC\" status)",
+      "Bash(git -C:*)"
+    ]
+  }
+}

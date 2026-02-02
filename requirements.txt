@@ -1,0 +1,11 @@
+# Offline Voice Field Assistant Dependencies
+
+# Audio I/O
+sounddevice>=0.4.6
+numpy>=1.24.0
+
+# Push-to-talk key detection
+# Windows: keyboard
+# Linux/Pi: pynput
+keyboard>=0.13.5; sys_platform == "win32"
+pynput>=1.7.6; sys_platform != "win32"
